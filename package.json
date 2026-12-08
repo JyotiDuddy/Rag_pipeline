@@ -1,0 +1,16 @@
+{
+  "name": "rag-pipeline",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "Rag_pipeline"
+  },
+  "license": "ISC",
+  "author": "Jyoti",
+  "type": "Module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
